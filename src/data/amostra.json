@@ -1,0 +1,631 @@
+{
+ "meta": {
+  "origem": "amostra-local",
+  "inicio": "2026-06-28",
+  "fim": "2026-09-25"
+ },
+ "contas": [
+  {
+   "id": "checking",
+   "name": "Plaid Checking",
+   "type": "depository",
+   "subtype": "checking",
+   "current": 110,
+   "available": 100,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "saving",
+   "name": "Plaid Saving",
+   "type": "depository",
+   "subtype": "savings",
+   "current": 210,
+   "available": 200,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "cd",
+   "name": "Plaid CD",
+   "type": "depository",
+   "subtype": "cd",
+   "current": 1000,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "credit",
+   "name": "Plaid Credit Card",
+   "type": "credit",
+   "subtype": "credit card",
+   "current": 410,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "money-market",
+   "name": "Plaid Money Market",
+   "type": "depository",
+   "subtype": "money market",
+   "current": 43200,
+   "available": 43200,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "ira",
+   "name": "Plaid IRA",
+   "type": "investment",
+   "subtype": "ira",
+   "current": 320.76,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "401k",
+   "name": "Plaid 401k",
+   "type": "investment",
+   "subtype": "401k",
+   "current": 23631.98,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "student",
+   "name": "Plaid Student Loan",
+   "type": "loan",
+   "subtype": "student",
+   "current": 65262,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "mortgage",
+   "name": "Plaid Mortgage",
+   "type": "loan",
+   "subtype": "mortgage",
+   "current": 56302.06,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "hsa",
+   "name": "Plaid HSA",
+   "type": "depository",
+   "subtype": "hsa",
+   "current": 6009,
+   "available": 6009,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "cash",
+   "name": "Plaid Cash Management",
+   "type": "depository",
+   "subtype": "cash management",
+   "current": 12060,
+   "available": 12060,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "auto",
+   "name": "Plaid Auto Loan",
+   "type": "loan",
+   "subtype": "auto",
+   "current": 23211.33,
+   "available": null,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "heloc",
+   "name": "Plaid Home Equity Line of Credit",
+   "type": "loan",
+   "subtype": "home equity",
+   "current": 13500.5,
+   "available": 47647.5,
+   "limit": null,
+   "currency": "USD"
+  },
+  {
+   "id": "business",
+   "name": "Plaid Business Credit Card",
+   "type": "credit",
+   "subtype": "credit card",
+   "current": 5020,
+   "available": 4980,
+   "limit": null,
+   "currency": "USD"
+  }
+ ],
+ "transacoes": [
+  {
+   "id": "tx-1-01",
+   "date": "2026-09-24",
+   "name": "Uber 072515 SF**POOL**",
+   "amount": 6.33,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-02",
+   "date": "2026-09-21",
+   "name": "Tectra Inc",
+   "amount": 500,
+   "currency": "USD",
+   "category": "RENT_AND_UTILITIES",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-1-03",
+   "date": "2026-09-20",
+   "name": "AUTOMATIC PAYMENT - THANK",
+   "amount": 2078.5,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-1-04",
+   "date": "2026-09-20",
+   "name": "KFC",
+   "amount": 500,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-1-05",
+   "date": "2026-09-20",
+   "name": "Madison Bicycle Shop",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-1-06",
+   "date": "2026-09-11",
+   "name": "CREDIT CARD 3333 PAYMENT *//",
+   "amount": 25,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-1-07",
+   "date": "2026-09-11",
+   "name": "Uber 063015 SF**POOL**",
+   "amount": 5.4,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-08",
+   "date": "2026-09-10",
+   "name": "ACH Electronic CreditGUSTO PAY 123456",
+   "amount": 5850,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "money-market",
+   "pending": false
+  },
+  {
+   "id": "tx-1-09",
+   "date": "2026-09-10",
+   "name": "CD DEPOSIT .INITIAL.",
+   "amount": 1000,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "cd",
+   "pending": false
+  },
+  {
+   "id": "tx-1-10",
+   "date": "2026-09-09",
+   "name": "Touchstone Climbing",
+   "amount": 78.5,
+   "currency": "USD",
+   "category": "PERSONAL_CARE",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-1-11",
+   "date": "2026-09-09",
+   "name": "United Airlines",
+   "amount": -500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-12",
+   "date": "2026-09-08",
+   "name": "McDonald's",
+   "amount": 12,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-13",
+   "date": "2026-09-08",
+   "name": "Starbucks",
+   "amount": 4.33,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-14",
+   "date": "2026-09-07",
+   "name": "SparkFun",
+   "amount": 89.4,
+   "currency": "USD",
+   "category": "GENERAL_MERCHANDISE",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-1-15",
+   "date": "2026-09-06",
+   "name": "INTRST PYMNT",
+   "amount": -4.22,
+   "currency": "USD",
+   "category": "INCOME",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-1-16",
+   "date": "2026-08-28",
+   "name": "United Airlines",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-01",
+   "date": "2026-08-25",
+   "name": "Uber 072515 SF**POOL**",
+   "amount": 6.33,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-02",
+   "date": "2026-08-22",
+   "name": "Tectra Inc",
+   "amount": 500,
+   "currency": "USD",
+   "category": "RENT_AND_UTILITIES",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-03",
+   "date": "2026-08-21",
+   "name": "AUTOMATIC PAYMENT - THANK",
+   "amount": 2078.5,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-04",
+   "date": "2026-08-21",
+   "name": "KFC",
+   "amount": 500,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-05",
+   "date": "2026-08-21",
+   "name": "Madison Bicycle Shop",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-06",
+   "date": "2026-08-12",
+   "name": "CREDIT CARD 3333 PAYMENT *//",
+   "amount": 25,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-2-07",
+   "date": "2026-08-12",
+   "name": "Uber 063015 SF**POOL**",
+   "amount": 5.4,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-08",
+   "date": "2026-08-11",
+   "name": "ACH Electronic CreditGUSTO PAY 123456",
+   "amount": 5850,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "money-market",
+   "pending": false
+  },
+  {
+   "id": "tx-2-09",
+   "date": "2026-08-11",
+   "name": "CD DEPOSIT .INITIAL.",
+   "amount": 1000,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "cd",
+   "pending": false
+  },
+  {
+   "id": "tx-2-10",
+   "date": "2026-08-10",
+   "name": "Touchstone Climbing",
+   "amount": 78.5,
+   "currency": "USD",
+   "category": "PERSONAL_CARE",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-2-11",
+   "date": "2026-08-10",
+   "name": "United Airlines",
+   "amount": -500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-12",
+   "date": "2026-08-09",
+   "name": "McDonald's",
+   "amount": 12,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-13",
+   "date": "2026-08-09",
+   "name": "Starbucks",
+   "amount": 4.33,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-14",
+   "date": "2026-08-08",
+   "name": "SparkFun",
+   "amount": 89.4,
+   "currency": "USD",
+   "category": "GENERAL_MERCHANDISE",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-2-15",
+   "date": "2026-08-07",
+   "name": "INTRST PYMNT",
+   "amount": -4.22,
+   "currency": "USD",
+   "category": "INCOME",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-2-16",
+   "date": "2026-07-29",
+   "name": "United Airlines",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-01",
+   "date": "2026-07-26",
+   "name": "Uber 072515 SF**POOL**",
+   "amount": 6.33,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-02",
+   "date": "2026-07-23",
+   "name": "Tectra Inc",
+   "amount": 500,
+   "currency": "USD",
+   "category": "RENT_AND_UTILITIES",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-03",
+   "date": "2026-07-22",
+   "name": "AUTOMATIC PAYMENT - THANK",
+   "amount": 2078.5,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-04",
+   "date": "2026-07-22",
+   "name": "KFC",
+   "amount": 500,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-05",
+   "date": "2026-07-22",
+   "name": "Madison Bicycle Shop",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-06",
+   "date": "2026-07-13",
+   "name": "CREDIT CARD 3333 PAYMENT *//",
+   "amount": 25,
+   "currency": "USD",
+   "category": "LOAN_PAYMENTS",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-3-07",
+   "date": "2026-07-13",
+   "name": "Uber 063015 SF**POOL**",
+   "amount": 5.4,
+   "currency": "USD",
+   "category": "TRANSPORTATION",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-08",
+   "date": "2026-07-12",
+   "name": "ACH Electronic CreditGUSTO PAY 123456",
+   "amount": 5850,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "money-market",
+   "pending": false
+  },
+  {
+   "id": "tx-3-09",
+   "date": "2026-07-12",
+   "name": "CD DEPOSIT .INITIAL.",
+   "amount": 1000,
+   "currency": "USD",
+   "category": "TRANSFER_OUT",
+   "accountId": "cd",
+   "pending": false
+  },
+  {
+   "id": "tx-3-10",
+   "date": "2026-07-11",
+   "name": "Touchstone Climbing",
+   "amount": 78.5,
+   "currency": "USD",
+   "category": "PERSONAL_CARE",
+   "accountId": "credit",
+   "pending": false
+  },
+  {
+   "id": "tx-3-11",
+   "date": "2026-07-11",
+   "name": "United Airlines",
+   "amount": -500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-12",
+   "date": "2026-07-10",
+   "name": "McDonald's",
+   "amount": 12,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-13",
+   "date": "2026-07-10",
+   "name": "Starbucks",
+   "amount": 4.33,
+   "currency": "USD",
+   "category": "FOOD_AND_DRINK",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-14",
+   "date": "2026-07-09",
+   "name": "SparkFun",
+   "amount": 89.4,
+   "currency": "USD",
+   "category": "GENERAL_MERCHANDISE",
+   "accountId": "checking",
+   "pending": false
+  },
+  {
+   "id": "tx-3-15",
+   "date": "2026-07-08",
+   "name": "INTRST PYMNT",
+   "amount": -4.22,
+   "currency": "USD",
+   "category": "INCOME",
+   "accountId": "saving",
+   "pending": false
+  },
+  {
+   "id": "tx-3-16",
+   "date": "2026-06-29",
+   "name": "United Airlines",
+   "amount": 500,
+   "currency": "USD",
+   "category": "TRAVEL",
+   "accountId": "credit",
+   "pending": false
+  }
+ ]
+}

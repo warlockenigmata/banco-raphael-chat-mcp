@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Banco Raphael">
+  <path fill="#0a3fa8" d="M32 0C7.500 0 0 7.500 0 32s7.500 32 32 32 32-7.500 32-32S56.500 0 32 0Z"/>
+  <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#8fc2ff" d="M33 36.500 43.500 47"/>
+    <path stroke="#fff" d="M21.500 47V17.500H34a9.500 9.500 0 0 1 0 19H21.500"/>
+  </g>
+</svg>
