@@ -2,7 +2,7 @@
 
 Baseado na especificação das páginas 25 a 28 do guia da aula, reescrita para o Banco Raphael e com a melhoria escolhida.
 
-Como usar: mande primeiro no modo chat, responda às dúvidas e só depois peça para construir. Anexe `src/data/amostra.json` e `marca/icone.svg` junto com o prompt. Não cole nenhuma chave.
+Como usar: mande primeiro no modo chat, responda às dúvidas e só depois peça para construir. Anexe `src/data/amostra.json` e `marca/icone.svg` junto com o prompt. Se o Lovable não aceitar anexos, envie em seguida o [segundo prompt](prompt-lovable-dados.md), que traz os dois em texto. Não cole nenhuma chave.
 
 ## 1. Pedido principal
 
