@@ -4,6 +4,8 @@
 
 Um assistente em português, dentro do app do banco, que responde sobre contas, saldos e transações e mostra de onde veio cada número.
 
+**[Abrir o app](https://warlockenigmata.github.io/banco-raphael-chat-mcp/)**
+
 > **Demonstração com dados fictícios.** Não há banco real, login nem conexão ao vivo. A Plaid Sandbox é um laboratório e não representa o Open Finance brasileiro, que em produção exige consentimento e segurança.
 
 ![Saldos, dívidas e crédito separados](docs/desktop-saldos.png)
@@ -92,7 +94,9 @@ Não há chaves no código, no navegador nem no histórico da conversa. O script
 
 ## App publicado
 
-Ainda não publicado. A publicação é feita no GitHub Pages por [.github/workflows/publicar.yml](.github/workflows/publicar.yml), depois que os testes passam.
+**https://warlockenigmata.github.io/banco-raphael-chat-mcp/**
+
+A publicação é feita no GitHub Pages por [.github/workflows/publicar.yml](.github/workflows/publicar.yml), depois que os testes passam.
 
 ## O que falta
 
