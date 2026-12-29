@@ -61,7 +61,7 @@ Perguntas sobre gastos seguem o mesmo caminho com `POST /transactions/get`. Na P
 | Servidor | Tipo | Endereço ou comando | Chave |
 | --- | --- | --- | --- |
 | Pluggy | Streamable HTTP | `https://mcp.pluggy.ai/mcp` | Nenhuma |
-| Plaid | STDIO | caminho do `uvx`, com o argumento `mcp-server-plaid` | `PLAID_CLIENT_ID` e `PLAID_SECRET` de Sandbox, como variáveis de ambiente |
+| Plaid | STDIO | caminho do `uvx`, com os argumentos `--with plaid-python==39.2.0 mcp-server-plaid` | `PLAID_CLIENT_ID` e `PLAID_SECRET` de Sandbox, como variáveis de ambiente |
 
 Depois de salvar, reinicie a IA e confira com `/mcp`. O passo a passo para Windows, com os erros comuns, está em [docs/configurar-mcp-windows.md](docs/configurar-mcp-windows.md).
 
@@ -111,5 +111,5 @@ A publicação é feita no GitHub Pages por [.github/workflows/publicar.yml](.gi
 ## Limites desta entrega
 
 - O app responde por regras em código e lê uma amostra local. Não há modelo de IA nem servidor MCP conectado a ele.
-- A leitura real da Plaid foi feita pelo script, que chama a API direto. A configuração dos servidores MCP está documentada, mas não há print deles conectados na IA.
+- A leitura real da Plaid foi feita pelo script, que chama a API direto. A configuração dos servidores MCP está documentada, mas não há print deles conectados na IA. Num teste sem chaves reais, o servidor da Plaid iniciou e listou suas quatro ferramentas.
 - O prompt para o Lovable está incluído, mas este código não foi exportado de lá.

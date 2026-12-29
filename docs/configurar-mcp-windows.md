@@ -37,12 +37,12 @@ Para comparar: um Item representa a conexão do seu app com uma instituição, f
    (Get-Command uvx).Source
    ```
 
-3. No Codex, adicione um servidor **STDIO** com esse caminho no comando, `mcp-server-plaid` em argumentos e as variáveis `PLAID_CLIENT_ID` e `PLAID_SECRET`. Pelo arquivo, fica assim:
+3. No Codex, adicione um servidor **STDIO** com esse caminho no comando, `--with`, `plaid-python==39.2.0` e `mcp-server-plaid` em argumentos, nessa ordem, e as variáveis `PLAID_CLIENT_ID` e `PLAID_SECRET`. Pelo arquivo, fica assim:
 
    ```toml
    [mcp_servers.plaid]
    command = 'C:\caminho\que\apareceu\uvx.exe'
-   args = ["mcp-server-plaid"]
+   args = ["--with", "plaid-python==39.2.0", "mcp-server-plaid"]
    startup_timeout_sec = 60
 
    [mcp_servers.plaid.env]
@@ -74,14 +74,14 @@ Com o repositório clonado, use `uv run scripts/consultar_plaid.py --salvar`. A 
 ## No Claude para Windows
 
 1. No menu do aplicativo, abra **Desenvolvedor > Abrir arquivo de configuração do aplicativo**.
-2. Acrescente os servidores em `mcpServers`, sem apagar o que já existir. Troque o caminho pelo resultado de `(Get-Command uvx).Source -replace '\\\\','/'`:
+2. Acrescente os servidores em `mcpServers`, sem apagar o que já existir. Troque o caminho pelo resultado de `(Get-Command uvx).Source -replace '\\','/'`:
 
    ```json
    {
      "mcpServers": {
        "plaid": {
          "command": "C:/caminho/que/apareceu/uvx.exe",
-         "args": ["mcp-server-plaid"],
+         "args": ["--with", "plaid-python==39.2.0", "mcp-server-plaid"],
          "env": { "PLAID_CLIENT_ID": "COLE_AQUI", "PLAID_SECRET": "COLE_AQUI" }
        },
        "pluggy": {
@@ -102,6 +102,7 @@ O [`mcp-proxy`](https://github.com/sparfenyuk/mcp-proxy) é uma ponte de terceir
 | --- | --- |
 | `uvx` não encontrado | Abra outro terminal e use o caminho completo |
 | Servidor listado, mas sem ferramentas | Reinicie o Codex e abra uma conversa nova |
+| `No module named 'plaid.api'` | Confira o argumento `plaid-python==39.2.0`. Em 29/12/2026, o servidor não abria com a versão mais nova dessa biblioteca |
 | Erro de TOML | Procure seção `plaid` repetida e barra invertida entre aspas duplas |
 | `INVALID_API_KEYS` | Confira se o secret é o de Sandbox |
 | `PRODUCT_NOT_READY` | Espere um pouco; o script já tenta três vezes |
