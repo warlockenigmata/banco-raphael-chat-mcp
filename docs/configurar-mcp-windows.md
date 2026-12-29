@@ -1,6 +1,6 @@
 # Configurar os servidores MCP no Windows
 
-O guia da aula foi feito num Mac. Aqui está o equivalente para Windows, no PowerShell. Os passos vêm da documentação oficial e do guia, e ainda precisam ser executados no seu computador.
+O guia da aula foi feito num Mac. Aqui está o equivalente para Windows, no PowerShell. A consulta ao Sandbox no fim desta página já foi executada no Windows. A configuração dos dois servidores MCP vem da documentação oficial e do guia, e ainda não foi testada.
 
 ## Pluggy: documentação, sem chave
 
@@ -64,12 +64,12 @@ O [`mcp-server-plaid`](https://pypi.org/project/mcp-server-plaid/) tem quatro fe
 $env:PLAID_CLIENT_ID = Read-Host "Client ID"
 $env:PLAID_SECRET = Read-Host "Secret de Sandbox"
 Clear-Host
-python scripts/consultar_plaid.py
+uv run https://raw.githubusercontent.com/warlockenigmata/banco-raphael-chat-mcp/main/scripts/consultar_plaid.py
 ```
 
 O script cria um Item, lê contas e transações dos últimos 90 dias e mostra três padrões de gasto. Ele não imprime nem grava chaves ou token. O print dessa tela, depois do `Clear-Host`, serve de evidência.
 
-Com `--salvar`, a leitura substitui `src/data/amostra.json` e o app passa a informar essa origem. Nesse caso os testes que comparam os totais do guia deixam de valer, porque os dados mudam.
+Com o repositório clonado, use `uv run scripts/consultar_plaid.py --salvar`. A leitura substitui `src/data/amostra.json` e o app passa a informar essa origem. Nesse caso os testes que comparam os totais do guia deixam de valer, porque os dados mudam.
 
 ## Se falhar
 

@@ -33,6 +33,14 @@ O cliente já abre o app do banco para ver o saldo. O chat fica ali e troca a bu
 
 As 14 contas, as cinco transações mais recentes e os totais por categoria são os publicados no guia da aula. As outras 43 transações foram **reconstruídas** para fechar com esses totais: suas datas e contas são ilustrativas, assim como a categoria de Tectra Inc e de Madison Bicycle Shop. O arquivo não é uma resposta da API. `scripts/gerar_amostra.py` mostra como ele foi montado, e `scripts/consultar_plaid.py --salvar` o troca por uma leitura real do Sandbox.
 
+### Leitura real do Sandbox
+
+Em 29/12/2026, `scripts/consultar_plaid.py` criou um Item de teste e leu a API da Plaid no meu computador: 14 contas e 48 transações, de 01/10/2026 a 29/12/2026.
+
+![Terminal com contas, transações recentes e três padrões lidos da Plaid Sandbox](docs/plaid-sandbox.png)
+
+Os três padrões têm os mesmos totais que o app mostra: US$ 20.550,00 em transferências, US$ 1.548,99 em alimentação e US$ 35,19 em Uber. As datas mudam porque o Sandbox gera transações em relação ao dia da consulta. O app publicado continua lendo a amostra local.
+
 ## O caminho de uma resposta
 
 Exemplo: "qual é o meu saldo?"
@@ -100,4 +108,4 @@ A publicação é feita no GitHub Pages por [.github/workflows/publicar.yml](.gi
 
 ## O que falta
 
-- Conectar os servidores MCP com as chaves de Sandbox e incluir os prints das tabelas na IA. Até aqui, os prints são só do app.
+- Incluir os prints dos servidores MCP conectados e das tabelas na IA. A leitura acima foi feita pelo script, que chama a API direto.
