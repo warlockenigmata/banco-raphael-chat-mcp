@@ -71,6 +71,31 @@ O script cria um Item, lê contas e transações dos últimos 90 dias e mostra t
 
 Com o repositório clonado, use `uv run scripts/consultar_plaid.py --salvar`. A leitura substitui `src/data/amostra.json` e o app passa a informar essa origem. Nesse caso os testes que comparam os totais do guia deixam de valer, porque os dados mudam.
 
+## No Claude para Windows
+
+1. No menu do aplicativo, abra **Desenvolvedor > Abrir arquivo de configuração do aplicativo**.
+2. Acrescente os servidores em `mcpServers`, sem apagar o que já existir. Troque o caminho pelo resultado de `(Get-Command uvx).Source -replace '\\\\','/'`:
+
+   ```json
+   {
+     "mcpServers": {
+       "plaid": {
+         "command": "C:/caminho/que/apareceu/uvx.exe",
+         "args": ["mcp-server-plaid"],
+         "env": { "PLAID_CLIENT_ID": "COLE_AQUI", "PLAID_SECRET": "COLE_AQUI" }
+       },
+       "pluggy": {
+         "command": "C:/caminho/que/apareceu/uvx.exe",
+         "args": ["mcp-proxy", "--transport", "streamablehttp", "https://mcp.pluggy.ai/mcp"]
+       }
+     }
+   }
+   ```
+
+3. Use **Desenvolvedor > Recarregar configuração do MCP**. Se os servidores não aparecerem, feche o Claude por completo e abra de novo.
+
+O [`mcp-proxy`](https://github.com/sparfenyuk/mcp-proxy) é uma ponte de terceiros até o endereço oficial da Pluggy.
+
 ## Se falhar
 
 | Sintoma | O que fazer |

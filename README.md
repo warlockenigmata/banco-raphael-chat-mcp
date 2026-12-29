@@ -41,6 +41,8 @@ Em 29/12/2026, `scripts/consultar_plaid.py` criou um Item de teste e leu a API d
 
 Os três padrões têm os mesmos totais que o app mostra: US$ 20.550,00 em transferências, US$ 1.548,99 em alimentação e US$ 35,19 em Uber. As datas mudam porque o Sandbox gera transações em relação ao dia da consulta. O app publicado continua lendo a amostra local.
 
+As tabelas e a explicação dos três padrões, organizadas pelo Claude a partir dessa leitura, estão em [docs/tabelas-na-ia.md](docs/tabelas-na-ia.md).
+
 ## O caminho de uma resposta
 
 Exemplo: "qual é o meu saldo?"
@@ -106,6 +108,8 @@ Não há chaves no código, no navegador nem no histórico da conversa. O script
 
 A publicação é feita no GitHub Pages por [.github/workflows/publicar.yml](.github/workflows/publicar.yml), depois que os testes passam.
 
-## O que falta
+## Limites desta entrega
 
-- Incluir os prints dos servidores MCP conectados e das tabelas na IA. A leitura acima foi feita pelo script, que chama a API direto.
+- O app responde por regras em código e lê uma amostra local. Não há modelo de IA nem servidor MCP conectado a ele.
+- A leitura real da Plaid foi feita pelo script, que chama a API direto. A configuração dos servidores MCP está documentada, mas não há print deles conectados na IA.
+- O prompt para o Lovable está incluído, mas este código não foi exportado de lá.
